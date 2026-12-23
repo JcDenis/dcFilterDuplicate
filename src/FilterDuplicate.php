@@ -37,7 +37,7 @@ class FilterDuplicate extends SpamFilter
 
     public function isSpam(string $type, ?string $author, ?string $email, ?string $site, ?string $ip, ?string $content, ?int $post_id, string &$status): ?bool
     {
-        if ($type != 'comment' || is_null($content) || is_null($ip)) {
+        if ($type !== 'comment' || is_null($content) || is_null($ip)) {
             return null;
         }
         // Count characters of the text, content is already in HTML
