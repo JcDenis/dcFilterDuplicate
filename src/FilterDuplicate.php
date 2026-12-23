@@ -40,7 +40,8 @@ class FilterDuplicate extends SpamFilter
         if ($type != 'comment' || is_null($content) || is_null($ip)) {
             return null;
         }
-        if (strlen($content) < $this->getMinLength()) {
+        // Count characters of the text, content is already in HTML
+        if (mb_strlen(trim(Html::decodeEntities(Html::clean($content)))) < $this->getMinLength()) {
             return null;
         }
 
