@@ -1,3 +1,8 @@
+dcFilterDuplicate 1.9 - 2026.12.23
+===========================================================
+* [fix] Minimum length is counted in characters of the text, not in bytes of the HTML (#2)
+* [refactor] Apply Rector suggestions
+
 dcFilterDuplicate 1.8 - 2026.11.15
 ===========================================================
 * [fix] Mark duplicates only on other blogs, same filter name, translated status, escaped IP
